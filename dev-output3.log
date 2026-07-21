@@ -89,3 +89,4 @@
 [browser] Invalid property scrollTrigger set to { once: [33mtrue[39m, start: [32m'top 70%'[39m, trigger: [32m'[object HTMLElement]'[39m } Missing plugin? gsap.registerPlugin() (src/components/sections/Contact.tsx:13:10)
 [browser] Invalid property scrollTrigger set to { once: [33mtrue[39m, start: [32m'top 90%'[39m, trigger: [32m'[object HTMLElement]'[39m } Missing plugin? gsap.registerPlugin() (src/components/Footer.tsx:21:10)
 [browser] GSAP target  not found. https://gsap.com
+^C^C
