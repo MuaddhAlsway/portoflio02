@@ -1,0 +1,13 @@
+
+> portoflio02@0.1.0 dev
+> next dev -p 3001
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://10.199.101.107:3001
+✓ Ready in 784ms
+
+ GET / 404 in 893ms (next.js: 749ms, application-code: 144ms)
+ GET / 404 in 74ms (next.js: 18ms, application-code: 56ms)
+ GET / 404 in 61ms (next.js: 21ms, application-code: 40ms)
+[?25h
